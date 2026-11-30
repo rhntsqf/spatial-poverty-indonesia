@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/raw/*
+!data/raw/indikator_kabkota.csv
+data/processed/
+output/*.rds
+.DS_Store

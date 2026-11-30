@@ -107,4 +107,4 @@ R packages: `sf`, `dplyr`, `tidyr`, `readr`, `stringr`, `ggplot2`, `corrplot`, `
 
 ## Author
 
-[Your name] · Statistics, Universitas Padjadjaran · [email] · [LinkedIn]
+Raihan Tsaqif · Statistics, Universitas Padjadjaran · muhamad.raihan2007@gmail.com
